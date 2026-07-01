@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+  <div class="weather-card">
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city (e.g., London)...">
+      <button id="search-btn">Search</button>
+    </div>
+
+    <div id="weather-info" class="hidden">
+      <h2 id="location-name">---</h2>
+      <p id="temperature">--°C</p>
+      <p id="description">--</p>
+      <div class="details">
+        <p>Humidity: <span id="humidity">--</span>%</p>
+        <p>Wind: <span id="wind-speed">--</span> km/h</p>
+      </div>
+    </div>
+
+    <p id="error-message" class="hidden">City not found. Please try again.</p>
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>
